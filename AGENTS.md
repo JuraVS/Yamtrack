@@ -2,7 +2,7 @@
 
 ### Issue tracker
 
-Use GitHub Issues in JuraVS/yamtrack-fork. See `docs/agents/issue-tracker.md`.
+Use GitHub Issues in JuraVS/Yamtrack. See `docs/agents/issue-tracker.md`.
 
 ### Triage labels
 

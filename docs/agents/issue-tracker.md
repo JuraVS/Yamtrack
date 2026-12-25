@@ -1,6 +1,6 @@
 # GitHub Issues
 
-Use `gh issue` with `-R JuraVS/yamtrack-fork` for all issue operations.
+Use `gh issue` with `-R JuraVS/Yamtrack` for all issue operations.
 Use `view` with comments to read tickets and `list` to find open work.
 Publish with `create` and return the issue URL. Use `edit` for labels.
 Explain resolutions in a comment before closing.
